@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Movies</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div id="movieGrid" class="grid"></div>
+
+    </div>
+
+    
+
+
+    <div id="popup" class="popup">
+
+        <div class="popupContent">
+
+            <h2>Add Movie</h2>
+
+            <input id="movieName" placeholder="Movie name">
+
+            <input id="posterUrl" placeholder="Poster image URL">
+
+            <select id="rating">
+                <option value="1">1 star</option>
+                <option value="2">2 stars</option>
+                <option value="3">3 stars</option>
+                <option value="4">4 stars</option>
+                <option value="5">5 stars</option>
+            </select>
+
+            <button onclick="addMovie()">Add Movie</button>
+            <button onclick="closePopup()">Cancel</button>
+
+        </div>
+
+    </div>
+
+    <div id="contextMenu" class="contextMenu">
+        <div onclick="editMovie()">Edit Movie</div>
+        <div onclick="deleteMovie()">Delete Movie</div>
+    </div>
+
+    
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
